@@ -1,0 +1,28 @@
+{
+  "appHost": {
+    "path": "apphost.cs"
+  },
+  "profiles": {
+    "https": {
+      "applicationUrl": "https://localhost:17105;http://localhost:15210",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "https://localhost:21134",
+        "ASPIRE_DASHBOARD_MCP_ENDPOINT_URL": "https://localhost:23083",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "https://localhost:22227"
+      }
+    },
+    "http": {
+      "applicationUrl": "http://localhost:15210",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "http://localhost:19075",
+        "ASPIRE_DASHBOARD_MCP_ENDPOINT_URL": "http://localhost:18025",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "http://localhost:20064",
+        "ASPIRE_ALLOW_UNSECURED_TRANSPORT": "true"
+      }
+    }
+  }
+}
