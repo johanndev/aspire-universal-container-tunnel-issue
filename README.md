@@ -25,4 +25,5 @@ Starting dashboard...
 ## Notes
 
 - AppHost uses `AddScalarApiReference()` with a project reference to `webapi`.
+- When Scalar integration is removed (for example, by commenting out `AddScalarApiReference()`), the app starts and runs normally.
 - If the container tunnel env var is not enabled, startup does not hang in this repro.
